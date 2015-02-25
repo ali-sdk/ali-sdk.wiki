@@ -1,3 +1,8 @@
+## Communication
+
+- Wangwang group: 287256076
+- Slack: https://cnode.slack.com
+
 ## Work flow
 
 - Write usage first
