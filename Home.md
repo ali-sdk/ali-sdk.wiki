@@ -7,7 +7,7 @@
 
 - Write usage first
 - Send PR for the usage, and got at least one `+1` or `LGTM`, then can merge.
-- Write the impl codes or sub module on [ali-sdk](https://github.com/ali-sdk) like [ali-oss](https://github.com/ali-sdk/ali-oss)
+- Write the impl codes or sub module on [ali-sdk](https://github.com/ali-sdk) like [ali-oss](https://github.com/ali-sdk/ali-oss) and [ali-rds](https://github.com/ali-sdk/ali-rds)
 - Send PR for codes, and got at least one `+1` or `LGTM`, then can merge.
 - Done.
 
