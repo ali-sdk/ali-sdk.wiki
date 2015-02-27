@@ -20,7 +20,10 @@ export ALI_SDK_RDS_USER=your-user
 export ALI_SDK_RDS_PASSWORD=your-password
 export ALI_SDK_RDS_DATABASE=your-database
 export ALI_SDK_OSS_ID=your-oss-id
-export ALI_SDK_OSS_SECRET=your-secret
+export ALI_SDK_OSS_SECRET=your-oss-secret
+export ALI_SDK_MQS_ID=your-mqs-id
+export ALI_SDK_MQS_SECRET=your-mqs-secret
+export ALI_SDK_MQS_NAME=your-mqs-queue-name
 ```
 Please use twitter account to visit, allows: `@deadhorse_busi`, `@fengmk2`
 
