@@ -25,6 +25,6 @@ export ALI_SDK_MQS_ID=your-mqs-id
 export ALI_SDK_MQS_SECRET=your-mqs-secret
 export ALI_SDK_MQS_NAME=your-mqs-queue-name
 ```
-Please use twitter account to visit, allows: `@deadhorse_busi`, `@fengmk2`
+Please use twitter account to visit, allows: @deadhorse_busi, @fengmk2, @popomore
 
-http://t.cn/Rw0aT7g 
+http://t.cn/RwWV30I 
