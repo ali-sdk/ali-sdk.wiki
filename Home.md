@@ -28,4 +28,4 @@ export ALI_SDK_MQS_NAME=your-mqs-queue-name
 
 Please use twitter account to visit, allows: @deadhorse_busi, @fengmk2, @popomore, @izensh, @fool2fish, shyvo1987@gmail.com
 
-Click http://t.cn/RLoBCfq to see raw data.
+Click http://t.co/USHltclxo5 to see raw data.
