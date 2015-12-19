@@ -26,6 +26,6 @@ export ALI_SDK_MQS_SECRET=your-mqs-secret
 export ALI_SDK_MQS_NAME=your-mqs-queue-name
 ```
 
-Please use twitter account to visit, allows: @deadhorse_busi, @fengmk2, @popomore, @izensh, @fool2fish, shyvo1987@gmail.com, robinqu@gmail.com
+Please use twitter account to visit, allows: @deadhorse_busi, @fengmk2, @popomore, @izensh, @fool2fish, shyvo1987@gmail.com, robinqu@gmail.com, gxcsoccer@gmail.com
 
-Click https://t.co/I4elM1yXEE to see raw data.
+Click https://t.co/tNdOxHbUy2 to see raw data.
